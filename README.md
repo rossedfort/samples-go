@@ -50,6 +50,10 @@ with an external configuration file, like TOML, decoupling connection settings f
   the Server will schedule a retry based on the Retry Policy. This Activity also includes a Heartbeat, which enables it
   to resume from the Activity Execution's last reported progress when it retries.
 
+- [**Failing local activity**](./failing-local-activity): Combines simple sequential Activities, fan-out /
+  fan-in over asynchronous data, and an intentionally failing local Activity that retries 50 times before
+  succeeding, driven by a custom Retry Policy on the `LocalActivityOptions`.
+
 - [**Child Workflow**](./child-workflow): Demonstrates how to use
   execute a Child Workflow from a Parent Workflow Execution. A Child Workflow Execution only returns to the Parent
   Workflow Execution after completing its last Run.
